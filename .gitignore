@@ -1,5 +1,38 @@
+# 다운로드된 PDF 파일 (저작권)
 PDF/
-*.csv
+*/PDF/
+
+# 디버그 파일
+debug_*.html
+
+# Python 캐시
 __pycache__/
 *.pyc
+*.pyo
+
+# 임시 폴더
 _temp/
+
+# 스킵 로그 (실행마다 재생성)
+*.csv
+스킵_열람하기.csv
+*/스킵_열람하기.csv
+
+# 이전 버전 스크립트
+kiss_download_all.py
+kiss_download_step2.py
+*/kiss_download_all.py
+*/kiss_download_step2.py
+
+# Chrome 디버깅 프로필
+chrome_kiss_debug/
+
+# OS 파일
+Thumbs.db
+.DS_Store
+
+# 스크린샷
+*.png
+
+# 노인차별경험 하위 .gitignore (루트에서 관리)
+노인차별경험/.gitignore
