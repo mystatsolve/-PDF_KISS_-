@@ -1,12 +1,5 @@
-# 다운로드된 PDF 파일
 PDF/
-
-# 디버그 파일
-debug_*.html
-
-# Python 캐시
+*.csv
 __pycache__/
 *.pyc
-
-# 스크린샷
-*.png
+_temp/
